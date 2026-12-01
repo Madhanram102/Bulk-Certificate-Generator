@@ -156,4 +156,4 @@ All styling lives in `CertificateGenerator.java`:
 ## Author
 
 **Madhanram M**
-GitHub: [@Madhanram102](https://github.com/Madhanram102)
+GitHub:- [@Madhanram102](https://github.com/Madhanram102)
